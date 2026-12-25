@@ -1,0 +1,7 @@
+{
+  "name": "qwen-local-desktop",
+  "productName": "千问·本地版",
+  "version": "1.0.0",
+  "main": "main.js",
+  "private": true
+}

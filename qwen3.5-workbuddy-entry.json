@@ -1,0 +1,14 @@
+{
+  "id": "qwen3.5",
+  "name": "千问 3.5 本地版（Qwen3.5-4B）",
+  "vendor": "Ollama",
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "supportsToolCall": true,
+  "supportsImages": false,
+  "supportsReasoning": false,
+  "maxInputTokens": 28672,
+  "maxOutputTokens": 4096,
+  "tags": [
+    "custom"
+  ]
+}
